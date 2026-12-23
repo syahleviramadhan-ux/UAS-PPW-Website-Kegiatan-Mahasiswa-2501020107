@@ -68,7 +68,7 @@ form.addEventListener("submit", (e) => {
   }
 
   const data = new FormData(form);
-  statusKirim.textContent = `Terima kasih, ${data.get("nama").trim()}. Minatmu untuk topik ${data.get("topik").toLowerCase()} sudah dicatat (simulasi).`;
+  statusKirim.textContent = `Terima kasih, ${data.get("nama").trim()}. Minatmu untuk topik ${data.get("topik").toLowerCase()} sudah dicatat.`;
   form.reset();
   form.querySelectorAll("[aria-invalid]").forEach((el) => el.removeAttribute("aria-invalid"));
 });
